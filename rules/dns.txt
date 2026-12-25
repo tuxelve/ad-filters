@@ -1,6 +1,6 @@
 ! Title: Big Ad filter
 ! Total count: 625375
-! Update Time(UTC+8): 2026-12-25 23:37:27
+! Update Time(UTC+8): 2026-12-26 05:15:47
 ||*-ad-sign.byteimg.com^
 ||*-ad.a.yximgs.com^
 ||*-analytics*.huami.com^
